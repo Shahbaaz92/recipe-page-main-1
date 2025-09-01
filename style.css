@@ -7,7 +7,10 @@ body {
   max-width: 736px;
   background-color: #f3e5d7;
   margin: 0 auto;
+  font-family: "Outfit", sans-serif;
 }
+
+/*Layout Styles*/
 
 .container {
   background-color: #fff;
@@ -18,12 +21,102 @@ body {
   gap: 40px;
 }
 header,
-main {
+main,
+section {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 32px;
+}
+section {
+  gap: 24px;
 }
 img {
   width: 100%;
   border-radius: 12px;
+}
+.prep-time {
+  padding: 24px;
+}
+main > section:not(:last-of-type) {
+  padding-bottom: 32px;
+  border-bottom: 1px solid #e3ddd7;
+}
+ul,
+ol {
+  padding: 0 30px;
+}
+
+/*Topography*/
+h1,
+h3 {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+}
+
+h1 {
+  color: #312e2c;
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #7a284e;
+}
+
+h3 {
+  font-size: 28px;
+  color: #854632;
+}
+
+p,
+li {
+  line-height: 24px;
+  margin-bottom: 5px;
+  font-size: 16px;
+  color: #5f564d;
+}
+li {
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+li::marker {
+  color: #854632;
+  font-weight: bold;
+  /* margin-right: 50px; */
+}
+li::before {
+  content: "";
+  margin-right: 20px;
+}
+table {
+  border-collapse: collapse;
+}
+tr td {
+  padding: 12px;
+  line-height: 24px;
+  font-size: 16px;
+}
+table tr:not(:last-of-type) {
+  border-bottom: 1px solid #e3dde3;
+}
+tr td:last-child {
+  color: #854632;
+  font-weight: 700;
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 0;
+  }
+  section {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+  img {
+    border-radius: 0;
+  }
+  h1 {
+    font-size: 36px;
+  }
 }
