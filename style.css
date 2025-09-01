@@ -37,6 +37,7 @@ img {
 }
 .prep-time {
   padding: 1.5em;
+  background-color: #fff7fb;
 }
 main > section:not(:last-of-type) {
   padding-bottom: 2em;
