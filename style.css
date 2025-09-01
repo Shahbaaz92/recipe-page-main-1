@@ -4,7 +4,6 @@
   box-sizing: border-box;
 }
 body {
-  max-width: 736px;
   background-color: #f3e5d7;
   margin: 0 auto;
   font-family: "Outfit", sans-serif;
@@ -13,8 +12,10 @@ body {
 /*Layout Styles*/
 
 .container {
+  max-width: 736px;
+  margin: 8em auto;
   background-color: #fff;
-  padding: 40px;
+  padding: 2.5em;
   border-radius: 24px;
   display: flex;
   flex-direction: column;
@@ -35,15 +36,15 @@ img {
   border-radius: 12px;
 }
 .prep-time {
-  padding: 24px;
+  padding: 1.5em;
 }
 main > section:not(:last-of-type) {
-  padding-bottom: 32px;
+  padding-bottom: 2em;
   border-bottom: 1px solid #e3ddd7;
 }
 ul,
 ol {
-  padding: 0 30px;
+  padding: 0 1.875em;
 }
 
 /*Topography*/
@@ -55,17 +56,17 @@ h3 {
 
 h1 {
   color: #312e2c;
-  font-size: 40px;
+  font-size: 2.5rem;
 }
 
 h2 {
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 600;
   color: #7a284e;
 }
 
 h3 {
-  font-size: 28px;
+  font-size: 1.75rem;
   color: #854632;
 }
 
@@ -73,7 +74,6 @@ p,
 li {
   line-height: 24px;
   margin-bottom: 5px;
-  font-size: 16px;
   color: #5f564d;
 }
 li {
@@ -83,19 +83,17 @@ li {
 li::marker {
   color: #854632;
   font-weight: bold;
-  /* margin-right: 50px; */
 }
 li::before {
   content: "";
-  margin-right: 20px;
+  margin-right: 1.25em;
 }
 table {
   border-collapse: collapse;
 }
 tr td {
-  padding: 12px;
+  padding: 0.75em;
   line-height: 24px;
-  font-size: 16px;
 }
 table tr:not(:last-of-type) {
   border-bottom: 1px solid #e3dde3;
@@ -108,15 +106,16 @@ tr td:last-child {
 @media (max-width: 500px) {
   .container {
     padding: 0;
+    margin: 0;
   }
   section {
-    padding-left: 32px;
-    padding-right: 32px;
+    padding-left: 2em;
+    padding-right: 2em;
   }
   img {
     border-radius: 0;
   }
   h1 {
-    font-size: 36px;
+    font-size: 2.25rem;
   }
 }
